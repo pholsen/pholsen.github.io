@@ -1,5 +1,7 @@
 /* Yazi sayfalari: eski metinlerin kullandigi siniflar, yeni gorunumle */
-.article{width:100%;max-width:1040px;padding:clamp(22px,4vw,56px)}
+.article{width:100%;padding:clamp(22px,4vw,56px)}
+/* genis ekranda kart alani doldurur, metin okunacak genislikte ortada kalir */
+.article>*{max-width:920px;margin-left:auto;margin-right:auto}
 .article header{padding-bottom:26px;margin-bottom:34px;border-bottom:2px solid var(--navy)}
 .article h1{font-size:clamp(32px,3.4vw,50px)}
 .article header p{margin-top:12px;font-size:18px}
@@ -9,7 +11,9 @@
 .text-body p{margin:0 0 1.3em}
 .text-body h2,.text-body h3,.text-body h4,.text-body h5{font-weight:800;letter-spacing:-.01em;line-height:1.2;margin:1.7em 0 .7em;color:var(--navy)!important}
 .text-body h2{font-size:32px}.text-body h3{font-size:26px}.text-body h4{font-size:20px}.text-body h5{font-size:18px}
-.text-body>:first-child,.text-body div>h3:first-child,.text-body div>h4:first-child,.text-body div>h5:first-child{margin-top:0}
+/* eski h3-h5 basliklar: seviye duzeldi, gorunus ayni */
+.text-body .h3{font-size:26px}.text-body .h4{font-size:20px}.text-body .h5{font-size:18px}
+.text-body>:first-child,.text-body div>h2:first-child,.text-body div>h3:first-child,.text-body div>h4:first-child,.text-body div>h5:first-child{margin-top:0}
 .text-body a{font-weight:500;text-underline-offset:3px}
 .text-body ul,.text-body ol{margin:0 0 1.4em;padding-left:1.3em}
 .text-body li{margin-bottom:.45em}
@@ -18,7 +22,7 @@
 .text-body img{display:block;max-width:100%;height:auto;max-height:520px;margin:0 auto;border:2px solid var(--navy);border-radius:12px;box-shadow:5px 5px 0 var(--orange)}
 .text-body img+img{margin-top:24px}
 .text-body figure{margin:36px 0}
-.text-body figcaption,.text-body .img-caption{margin-top:16px;font-size:16px;text-align:center}
+.text-body figcaption,.text-body .img-caption,.text-body .chart-caption{margin-top:16px;font-size:16px;text-align:center}
 .text-body .img-caption{margin-bottom:32px}
 .text-body .slide-image+.img-caption{margin-top:16px}
 .fw-bold,.font-weight-bold{font-weight:700}
@@ -32,6 +36,9 @@
 .row>[class*=col-lg-6],.row>[class*=col-md-5],.row>[class*=col-md-6]{flex:1 1 300px}
 .row>.col-6{flex:1 1 200px}
 .row>.col-lg-4{flex:1 1 240px}
+.row .row{margin-bottom:0;gap:16px}
+.row .row>.col-6{flex:1 1 130px}
+.source{font-size:16px}
 .content-block{align-items:center;margin-bottom:56px}
 .content-block.flex-row-reverse{flex-direction:row-reverse}
 
@@ -45,7 +52,22 @@
 /* kutular */
 .alert,.toc-box,.presentation-box,.text-body .note{background:#f4eff2!important;border:0!important;border-radius:12px;padding:20px 24px;margin:28px 0}
 .alert>:last-child,.toc-box>:last-child,.presentation-box>:last-child{margin-bottom:0}
-.toc-box .row{margin:0}
+.text-body .toc-box h3{font-size:24px;margin-top:0}
+.toc{list-style:none;padding:0!important;columns:2 300px;column-gap:36px}
+.toc li{break-inside:avoid;line-height:1.4;margin:0 0 .7em}
+.toc .alt{padding-left:18px}
+.toc a{text-decoration:none}
+.toc a:hover{text-decoration:underline}
+/* tez: genis ekranda icindekiler sagda, okurken sabit */
+@media(min-width:1650px){
+  .has-toc{overflow:visible}
+  .has-toc>*{max-width:none}
+  .has-toc .thesis-container{display:grid;grid-template-columns:minmax(0,920px) minmax(300px,380px);justify-content:space-between;gap:48px;align-items:start}
+  .has-toc .thesis-body{grid-column:1;grid-row:1}
+  .has-toc .toc-box{grid-column:2;grid-row:1;position:sticky;top:28px;margin:0;max-height:calc(100vh - 56px);overflow-y:auto}
+  .has-toc .toc{columns:auto}
+  .thesis-body>:first-child{margin-top:0}
+}
 .text-body .bg-light{background:none;padding:0;margin:20px 0;font-size:16px;font-weight:500}
 .case-study-box{margin:48px 0;border-top:4px solid var(--orange);padding-top:24px}
 .case-study-header h3{margin:0 0 20px}

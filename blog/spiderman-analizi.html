@@ -4,11 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Spiderman ve Görev Yapısı · Kadir Cem Yılmaz</title>
-<meta name="description" content="A detailed look at the design of Marvel&#x27;s Spiderman by Insomniac Games. I analyze the game mechanics, like web-swinging and combat, to see how they keep players engaged. It explains why this game is so successful compared to older ones.">
+<meta name="description" content="Insomniac Games&#x27;in Marvel&#x27;s Spiderman oyununun tasarımına detaylı bir bakış. Ağ atma ve dövüş gibi mekaniklerin oyuncuyu nasıl oyunda tuttuğunu ve oyunun eskilerine göre neden bu kadar başarılı olduğunu inceliyorum.">
 <meta name="author" content="Kadir Cem Yılmaz">
 <meta property="og:title" content="Spiderman ve Görev Yapısı · Kadir Cem Yılmaz">
-<meta property="og:description" content="A detailed look at the design of Marvel&#x27;s Spiderman by Insomniac Games. I analyze the game mechanics, like web-swinging and combat, to see how they keep players engaged. It explains why this game is so successful compared to older ones.">
-<meta property="og:image" content="https://pholsen.github.io/assets/img/site/motel.jpg">
+<meta property="og:description" content="Insomniac Games&#x27;in Marvel&#x27;s Spiderman oyununun tasarımına detaylı bir bakış. Ağ atma ve dövüş gibi mekaniklerin oyuncuyu nasıl oyunda tuttuğunu ve oyunun eskilerine göre neden bu kadar başarılı olduğunu inceliyorum.">
+<meta property="og:image" content="https://pholsen.github.io/assets/img/og/spiderman-analizi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pholsen.github.io/blog/spiderman-analizi.html">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,21 +30,23 @@
   <div class="who">
     <a class="logo" href="../index.html">pholsen</a>
     <p class="name">Kadir Cem Yılmaz</p>
-    <p class="lead">I design games, and I research how people find them. Based in Mersin, Türkiye.</p>
+    <p class="lead">Game designer and co-founder of WishMore Games. Based in Mersin, Türkiye.</p>
     <nav class="menu" aria-label="Main">
       <a href="../index.html#games">Games</a>
       <a href="../blog.html" aria-current="page">Articles</a>
       <a href="../index.html#about">About</a>
     </nav>
+    <a class="btn" href="../assets/files/KadirCemYilmazCV.pdf" target="_blank" rel="noopener">Download CV</a>
     <div class="social">
-      <a href="https://www.linkedin.com/in/kadircemyilmaz/">LinkedIn</a>
-      <a href="https://github.com/pholsen">GitHub</a>
-      <a href="https://pholsen.itch.io/">itch.io</a>
-      <a href="https://x.com/_pholsen">X</a>
-      <a href="https://www.instagram.com/pholsendev/">Instagram</a>
-      <a href="https://www.tiktok.com/@pholsendev">TikTok</a>
+      <a href="mailto:kadircemyilmaz@outlook.com">Email</a>
+      <a href="https://wishmoregames.com/" target="_blank" rel="noopener">WishMore Games</a>
+      <a href="https://www.linkedin.com/in/kadircemyilmaz/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/pholsen" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://pholsen.itch.io/" target="_blank" rel="noopener">itch.io</a>
+      <a href="https://x.com/_pholsen" target="_blank" rel="noopener">X</a>
+      <a href="https://www.instagram.com/pholsendev/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@pholsendev" target="_blank" rel="noopener">TikTok</a>
     </div>
-    <a class="btn" href="../assets/files/KadirCemYilmazCV.pdf">Download CV</a>
   </div>
 </aside>
 
@@ -56,14 +63,14 @@
             <div class="row justify-content-center">
                 <div class="col-lg-10 report-text">
                     <div class="alert alert-light border-0 shadow-sm p-4 mb-5">
-                        <h4 class="text-uppercase mb-3">Giriş</h4>
+                        <h2 class="h4 text-uppercase mb-3">Giriş</h2>
                         <p class="mb-0">Spiderman oyunları tarihte ilk olarak 1982 yılında Atari 2600 konsoluna çıkış yaparak karşımıza çıkıyor. Yıllar içinde birbirinden farklı stüdyolar ve birbirinden farklı konsollara çıkış yapan Spiderman'lar günümüzde Insomniac çatısı altında kendi değerini bularak günümüzün kült yapımlarından biri olmayı başarıyor. Peki Insomniac eski Spiderman oyunlarından neleri farklı yaptı? Neleri daha iyi yaptı ki şu an günümüzde eski oyunlardan hiçbiri hatırlanmazken Insomniac'ın Spiderman oyunları oyun dünyasında yer etti? Bunun cevabını ve günümüzde modern AAA oyunlarda aşina olduğumuz görev yapılarının hangilerini hangi ölçüde, nasıl kullandığına dair bir inceleme yazıyor olacağım. Ele aldığım ve severek oynadığım Marvel's Spiderman oyununda görevleri sınıflandırdığım ve bu görevlerde hangi mekaniklerin kullanıldığı ve tasarımsal anlamda nelerden faydalandıklarını açıklıyor olacağım.</p>
                     </div>
-                    <h3 class="mb-4">Ana Fikir: Spiderman Oyunlarında Görev Çeşitliliği ve Mekaniklerin Kullanımları</h3>
+                    <h2 class="h3 mb-4">Ana Fikir: Spiderman Oyunlarında Görev Çeşitliliği ve Mekaniklerin Kullanımları</h2>
                     <p>2018 yılında Playstation 4 konsoluna çıkış yapmış Marvel's Spiderman günümüzde hala beğeni toplayan bir oyun olmuştur. Marvel's Spiderman'in başardığı en önemli şeylerden birisi açık dünyasının doluluğu ve New York şehrini hiç sıkılmadan gezip tozma olanağı sağlaması. Bu araştırmada ise açık dünyası dolduran elementleri tek tek inceleyip bunun yanında ana görev kurgusuna bakıp, görevlerde ve etkinliklerde oyunun hangi mekaniklerini kullandıklarını ve oyuncuyu nasıl oyunda tuttuklarını inceleyeceğim.</p>
                     <p>Temel olarak Spiderman karakterinin ağ atması, savaş yetenekleri, gizlilik yetenekleri, ağ yeteneği ile yaptıkları, ağ yeteneğini geliştirmesiyle oluşan mekanikler kullanılarak açık dünyada birbirinden farklı yan unsurlar eklenmiş oyuna. Bununla beraber ana hikayede ise hem Spiderman'in kişiliği, kendi hikayesi oyuna konu olmuş hem de yine Spidermanin yetenekleri görevlere konu edilmiştir. Bunun yanı sıra da boss savaşları oyuna eklenerek oyuncuların yeteneklerini harmanlayarak kullanmalarına olanak tanımıştır.</p>
                     <hr class="my-5">
-                    <h3 class="mb-4">Spiderman'in Yetenekleri</h3>
+                    <h2 class="h3 mb-4">Spiderman'in Yetenekleri</h2>
                     <ul class="custom-list">
                         <li><strong>1. Ağ Atma:</strong> Spiderman'in en ikonik yeteneklerinden biri ağ atmadır. Bu yetenek, hem savaşta hem de şehirde gezinirken kullanılabilir.
                             <ul>
@@ -97,7 +104,7 @@
                         </li>
                     </ul>
                     <hr class="my-5">
-                    <h3 class="mb-4">Oyunda Varolan Mekanikler</h3>
+                    <h2 class="h3 mb-4">Oyunda Varolan Mekanikler</h2>
                     <ul class="custom-list">
                         <li><strong>1. Açık Dünya Keşfi:</strong> Marvel's Spiderman oyunları, geniş ve detaylı bir açık dünya sunar. Oyuncular, New York şehrini özgürce keşfedebilirler. Hızlı Seyahat ve Keşif (gizlenmiş eşyalar, ipuçları) önemli unsurlardır.</li>
                         <li><strong>2. Görev Yapısı ve Çeşitleri:</strong> Ana Görevler hikayeyi ilerletirken, Yan Görevler ekstra içerik sunar.</li>
@@ -107,7 +114,7 @@
                         <li><strong>6. Etkileşimli Çevre:</strong> Çevredeki nesneleri kullanarak düşmanlara saldırmak ve çevresel bulmacaları çözmek oyunun bir parçasıdır.</li>
                     </ul>
                     <hr class="my-5">
-                    <h3 class="mb-4">Ana Hikaye ve Ana Görev Kurgusu</h3>
+                    <h2 class="h3 mb-4">Ana Hikaye ve Ana Görev Kurgusu</h2>
                     <p>Marvel's Spiderman oyunlarının ana hikaye kurgusu, Spiderman'in şehirdeki suçlarla mücadele etmesi üzerine kuruludur. Oyunun ana görevleri, genellikle birkaç aşamadan oluşur ve oyunculara çeşitli mekanikler sunar:</p>
                     <p><strong>Açık Dünyada Bir Yere Girme:</strong> Ana görevler genellikle Spiderman'in belirli bir yere girip orada bir suç örgütüyle yüzleşmesini içerir. Bu görevlerde, oyuncular Spiderman'in ağ atma ve duvar tırmanma yeteneklerini kullanarak hedefe ulaşırlar. Örneğin, Fisk Tower'a yapılan baskın görevinde, oyuncular Spiderman'i kullanarak binanın dış cephesine tırmanır, camlardan içeri girer ve koridorlarda düşmanlarla karşılaşır. Bu görevlerdeki tasarım, oyunculara dikey hareket özgürlüğü sunarak mekanları farklı açılardan keşfetmelerine olanak tanır.</p>
                     <p><strong>Ağ Özelliklerinin Kullanılması:</strong> Spiderman'in ağ yetenekleri, görevlerde önemli bir rol oynar. Oyuncular, ağ atarak düşmanları etkisiz hale getirebilir, hızlıca yer değiştirebilir veya çevredeki nesneleri kullanarak saldırılar düzenleyebilirler. Örneğin, bir görevde Spiderman, bir grup düşmanı sessizce alt etmek için ağları kullanarak onları duvarlara ve tavanlara yapıştırabilir. Bu mekanikler, oyunculara yaratıcı stratejiler geliştirme imkanı sunar.</p>
@@ -116,7 +123,7 @@
                     <p><strong>Boss Savaşları:</strong> Ana hikayenin önemli anlarından biri de boss savaşlarıdır. Bu savaşlar, oyuncuların tüm yeteneklerini kullanarak büyük düşmanları alt etmelerini gerektirir. Her boss, kendine özgü taktikler ve zorluklar sunar. Örneğin, Kingpin ile yapılan savaşta, oyuncular Kingpin'in güçlü saldırılarından kaçınarak ona karşı saldırı düzenler.</p>
                     <p><strong>Mary Jane ile Gizlice İlerleme:</strong> Bazı görevlerde, oyuncular Mary Jane'in kontrolünü ele alır. Mary Jane, dikkat dağıtma yeteneğine sahiptir ve bu yetenekle düşmanları kandırarak gizlice ilerler. Örneğin, bir müzede geçen görevde, oyuncular Mary Jane'i kullanarak güvenlik görevlilerinin dikkatini dağıtır ve gizlice hedeflerine ulaşırlar. Bu görevler, oyunculara farklı bir bakış açısı sunar.</p>
                     <hr class="my-5">
-                    <h3 class="mb-4">Yan Görevler ve Açık Dünya Unsurları</h3>
+                    <h2 class="h3 mb-4">Yan Görevler ve Açık Dünya Unsurları</h2>
                     <p>Marvel's Spiderman oyunlarında yan görevler, ana görevleri tamamlayan ve oyunculara ekstra içerik sunan etkinliklerdir. Bu görevler, ana görevlerdeki mekaniklerin birçoğunu içerir ve oyunculara çeşitli deneyimler sunar:</p>
                     <ul class="custom-list">
                         <li><strong>Outpost Ele Geçirme:</strong> Şehirdeki suç örgütlerinin üslerini temizleyerek kontrol altına almak. Bu görevlerde, oyuncular düşman dalgalarıyla savaşır ve üsleri ele geçirir (Örn: Fisk'in inşaat alanları).</li>
@@ -128,17 +135,17 @@
                         <li><strong>New York Landmarkları Fotoğraflama:</strong> Şehirdeki önemli ve görmeye değer yerlerin fotoğraflarını çekmek. Bu görevler, oyuncuların şehri keşfetmesini teşvik eder.</li>
                     </ul>
                     <hr class="my-5">
-                    <h3 class="mb-4">Özet ve Sonuç</h3>
+                    <h2 class="h3 mb-4">Özet ve Sonuç</h2>
                     <p>Marvel's Spiderman oyunları, görev yapıları ve açık dünya unsurlarıyla zengin bir deneyim sunar. Ana görevlerde Spiderman'in yetenekleri ve mekanikleri ustalıkla kullanılırken, yan görevler bu deneyimi daha da derinleştirir. Insomniac Games, Spiderman'i oyun dünyasına taşırken, karakterin doğasına sadık kalmış ve oyunculara keyifli bir açık dünya macerası sunmayı başarmıştır. Bu görev yapıları ve mekanikler, oyunun başarısında büyük rol oynamıştır ve gelecekteki oyunlar için de ilham kaynağı olacaktır.</p>
                     <hr class="my-5">
-                    <h3 class="mb-4 text-secondary">Kaynakça</h3>
+                    <h2 class="h3 mb-4 text-secondary">Kaynakça</h2>
                     <ul class="list-unstyled">
-                        <li class="mb-2">Game design analysis: The frustrations of Mary Jane missions in Spider-Man. <a href="https://uxdesign.cc/game-design-analysis-exploring-the-frustrations-of-mary-jane-missions-in-marvels-spider-man-games-e8e4843c40d0" target="_blank">Link</a></li>
-                        <li class="mb-2">Hollywood Gamers: Digital Convergence in the Film and Video Game Industries. <a href="https://books.google.com.tr/books?hl=tr&lr=&id=RMd_J39qY_4C" target="_blank">Link</a></li>
-                        <li class="mb-2">Experimental Study of The Use of Spiderman Game Media. <a href="https://journal.unesa.ac.id/index.php/metafora/article/view/12536" target="_blank">Link</a></li>
-                        <li class="mb-2">Reflection of Marvel's Spider-Man Games in the Context of Current and Upcoming Media Trends. <a href="https://www.ceeol.com/search/article-detail?id=1009101" target="_blank">Link</a></li>
-                        <li class="mb-2">Adventures in level design: generating missions and spaces for action adventure games. <a href="https://dl.acm.org/doi/abs/10.1145/1814256.1814257" target="_blank">Link</a></li>
-                        <li class="mb-2">The Puppet Master Problem: Design for Real-World, Mission Based Gaming. <a href="https://avantgame.com/McGonigal_THE-PUPPET-MASTER-PROBLEM_MITpress.pdf" target="_blank">Link</a></li>
+                        <li class="mb-2"><a href="https://uxdesign.cc/game-design-analysis-exploring-the-frustrations-of-mary-jane-missions-in-marvels-spider-man-games-e8e4843c40d0" target="_blank" rel="noopener">Game design analysis: The frustrations of Mary Jane missions in Spider-Man</a></li>
+                        <li class="mb-2"><a href="https://books.google.com.tr/books?hl=tr&lr=&id=RMd_J39qY_4C" target="_blank" rel="noopener">Hollywood Gamers: Digital Convergence in the Film and Video Game Industries</a></li>
+                        <li class="mb-2"><a href="https://journal.unesa.ac.id/index.php/metafora/article/view/12536" target="_blank" rel="noopener">Experimental Study of The Use of Spiderman Game Media</a></li>
+                        <li class="mb-2"><a href="https://www.ceeol.com/search/article-detail?id=1009101" target="_blank" rel="noopener">Reflection of Marvel's Spider-Man Games in the Context of Current and Upcoming Media Trends</a></li>
+                        <li class="mb-2"><a href="https://dl.acm.org/doi/abs/10.1145/1814256.1814257" target="_blank" rel="noopener">Adventures in level design: generating missions and spaces for action adventure games</a></li>
+                        <li class="mb-2"><a href="https://avantgame.com/McGonigal_THE-PUPPET-MASTER-PROBLEM_MITpress.pdf" target="_blank" rel="noopener">The Puppet Master Problem: Design for Real-World, Mission Based Gaming</a></li>
                     </ul>
                 </div>
             </div>
