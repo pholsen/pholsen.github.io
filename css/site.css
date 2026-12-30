@@ -89,7 +89,7 @@ ul{margin:0;padding-left:20px}
 .info{display:flex;flex-direction:column;gap:clamp(12px,.9vw,18px);padding:clamp(20px,1.7vw,36px) clamp(18px,1.7vw,36px);font-size:clamp(16px,1vw,20px);line-height:1.42}
 .info h2{font-size:clamp(25px,1.9vw,38px)}
 .info>strong{margin-top:-7px}
-.info li{margin:4px 0}
+.info li{margin:3px 0}
 .info .btns{margin-top:auto}
 .info .btn{padding:9px 16px}
 .text{background:var(--navy);color:var(--cream);padding:22px;display:flex;flex-direction:column;gap:14px}
