@@ -1,359 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="Blog and Projects - Kadir Cem Yilmaz" />
-    <meta name="author" content="Kadir Cem Yilmaz" />
-    <title>Blog - Kadir Cem Yilmaz</title>
-    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-    
-    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;0,600;0,700;1,700&family=Rubik:wght@300;400;500;700&display=swap" rel="stylesheet">
-    
-    <link href="css/styles.css" rel="stylesheet" />
-    
-    <style>
-        /* --- SANZO WADA COLOR PALETTE --- */
-        :root {
-            --sanzo-blue: #064f6e;
-            --sanzo-orange: #f99d1b;
-            --sanzo-cream: #f5ecc2;
-        }
-
-        /* --- TYPOGRAPHY --- */
-        h1, h2, h3, h4, h5, h6, .navbar-brand, .masthead-heading, .card-title {
-            font-family: 'Kanit', sans-serif !important;
-            font-weight: 700; 
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-            color: var(--sanzo-blue) !important;
-        }
-        
-        body, p, .lead, .nav-link, .btn, .footer, .copyright, .text-muted, li, small {
-            font-family: 'Rubik', sans-serif !important;
-        }
-
-        /* COLORS & LAYOUT */
-        body {
-            background-color: var(--sanzo-cream) !important;
-            color: var(--sanzo-blue) !important;
-        }
-
-        #mainNav {
-            background-color: var(--sanzo-blue) !important;
-            padding-top: 1rem;
-            padding-bottom: 1rem;
-        }
-        #mainNav .navbar-brand { color: var(--sanzo-cream) !important; }
-        #mainNav .nav-link {
-            color: var(--sanzo-cream) !important;
-            font-weight: 500; 
-        }
-        #mainNav .nav-link:hover {
-            color: var(--sanzo-orange) !important;
-        }
-
-        header.masthead {
-            background-color: var(--sanzo-blue) !important;
-            padding-top: 11rem !important;
-            padding-bottom: 6rem !important;
-        }
-        .masthead-heading, .masthead-subheading, .text-white {
-            color: var(--sanzo-cream) !important;
-        }
-        .divider-light .divider-custom-line {
-            background-color: var(--sanzo-cream) !important;
-        }
-        .divider-light .divider-custom-icon {
-            color: var(--sanzo-orange) !important;
-        }
-
-        .card {
-            display: block !important;
-            width: 100% !important;
-            max-width: 100% !important;
-            background-color: #ffffff;
-            border: 2px solid var(--sanzo-blue);
-            border-radius: 15px;
-            box-shadow: 5px 5px 0px var(--sanzo-orange);
-            transition: transform 0.3s ease;
-        }
-        .card:hover {
-             transform: translateY(-2px);
-        }
-
-        .card-title {
-            color: var(--sanzo-blue) !important;
-        }
-        .text-muted {
-            color: #6c757d !important;
-        }
-
-        .btn {
-            transition: all 0.3s ease-in-out !important;
-            font-weight: 500;
-        }
-        .btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
-            cursor: pointer;
-        }
-        .btn-primary, .btn-xl {
-            background-color: var(--sanzo-orange) !important;
-            border-color: var(--sanzo-orange) !important;
-            color: #fff !important;
-        }
-        .btn-primary:hover {
-            background-color: #d68515 !important;
-        }
-
-        .footer {
-            background-color: var(--sanzo-blue) !important;
-            color: var(--sanzo-cream) !important;
-        }
-        .copyright {
-            background-color: #04384f !important;
-            color: var(--sanzo-cream) !important;
-        }
-
-        .btn-social {
-            border-width: 2px;
-            border-color: var(--sanzo-orange) !important;
-            color: var(--sanzo-orange) !important;
-            background-color: transparent !important;
-        }
-        .btn-social:hover {
-            background-color: var(--sanzo-orange) !important;
-            color: var(--sanzo-blue) !important;
-            border-color: var(--sanzo-orange) !important;
-            transform: translateY(-5px);
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Articles · Kadir Cem Yılmaz</title>
+<meta name="description" content="Articles by Kadir Cem Yılmaz on games, players and media, in English and Turkish.">
+<meta name="author" content="Kadir Cem Yılmaz">
+<meta property="og:title" content="Articles · Kadir Cem Yılmaz">
+<meta property="og:description" content="Articles by Kadir Cem Yılmaz on games, players and media, in English and Turkish.">
+<meta property="og:image" content="https://pholsen.github.io/assets/img/site/motel.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600&family=Rubik:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link href="css/site.css" rel="stylesheet">
 </head>
-<body id="page-top">
+<body class="sub">
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
 
-    <nav class="navbar navbar-expand-lg bg-secondary text-uppercase fixed-top" id="mainNav">
-        <div class="container">
-            <a class="navbar-brand" href="index.html">Kadir Cem Yilmaz</a>
-            <button class="navbar-toggler text-uppercase font-weight-bold bg-primary text-white rounded" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                Menu
-                <i class="fas fa-bars"></i>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="index.html#portfolio">Portfolio</a></li>
-                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="blog.html">Blog</a></li>
-                </ul>
-            </div>
-        </div>
+<aside class="card side-menu" lang="en">
+  <img class="portrait" src="assets/img/site/me.jpg" width="900" height="1198" alt="Kadir Cem Yılmaz">
+  <div class="who">
+    <a class="logo" href="index.html">pholsen</a>
+    <p class="name">Kadir Cem Yılmaz</p>
+    <p class="lead">I design games, and I research how people find them. Based in Mersin, Türkiye.</p>
+    <nav class="menu" aria-label="Main">
+      <a href="index.html#games">Games</a>
+      <a href="blog.html" aria-current="page">Articles</a>
+      <a href="index.html#about">About</a>
     </nav>
-
-    <header class="masthead bg-primary text-white text-center">
-        <div class="container d-flex align-items-center flex-column">
-            <h1 class="masthead-heading text-uppercase mb-0">Blog & Articles</h1>
-            <div class="divider-custom divider-light">
-                <div class="divider-custom-line"></div>
-                <div class="divider-custom-icon"><i class="fas fa-pen-nib"></i></div>
-                <div class="divider-custom-line"></div>
-            </div>
-            <p class="masthead-subheading font-weight-light mb-0">Academic Research, Game Design Notes, and Devlogs</p>
-        </div>
-    </header>
-
-    <section class="page-section" id="blog-list">
-        <div class="container">
-
-            <div class="card mb-5">
-                <div class="card-body p-4">
-                    <h2 class="card-title text-uppercase">Analyzing the Effect of Local Game News Sites on Regional Sales in Turkey and Poland</h2>
-                    <p class="text-muted mb-2">
-                        <small><i class="far fa-calendar-alt me-1"></i>June 2026</small>
-                        <span class="ms-2 badge" style="background-color: var(--sanzo-orange);">EN</span>
-                        <span class="badge bg-secondary"><i class="fas fa-tag me-1"></i>Academic Research</span>
-                        <span class="badge bg-dark"><i class="fas fa-user me-1"></i>Kadir Cem Yılmaz</span>
-                    </p>
-                    <p class="card-text lead">
-                        This Master's Thesis analyzes the commercial and cultural impact of gaming journalism on regional indie game sales in Turkey and Poland across 8 case studies (Stygian, The Thaumaturge, Supermarket Simulator, Darkwood, New Cycle, Carrion, Liar's Bar, The Invincible) using the Boxleiter Method and Steam review data.
-                    </p>
-                    <p class="mt-2 mb-0"><strong>DOI:</strong> <a href="https://doi.org/10.5281/zenodo.24298879" target="_blank" rel="noopener">10.5281/zenodo.24298879</a></p>
-                    <a href="blog/analyzing-effect-of-local-game-news-sites.html" class="btn btn-primary mt-3">Read Full Master's Thesis &rarr;</a>
-                </div>
-            </div>
-
-            <div class="card mb-5">
-                <div class="card-body p-4">
-                    <h2 class="card-title text-uppercase">Game Over for Rights: Unfair Work Culture in Turkish Indie Games</h2>
-                    <p class="text-muted mb-2">
-                        <small><i class="far fa-calendar-alt me-1"></i>June 2026</small>
-                        <span class="ms-2 badge" style="background-color: var(--sanzo-orange);">EN</span>
-                        <span class="badge bg-secondary"><i class="fas fa-tag me-1"></i>Investigative Journalism</span>
-                    </p>
-                    <p class="card-text lead">
-                        Working at a game studio usually sounds cool, but the reality is often quite different. This report analyzes business ethics violations and the impact of "crunch" culture on employee rights in Turkey’s independent game market, using the Hamlet Games case as a case study.
-                    </p>
-                    <a href="blog/game-over-for-rights.html" class="btn btn-primary mt-3">Read Full Article &rarr;</a>
-                </div>
-            </div>
-
-            <div class="card mb-5">
-                <div class="card-body p-4">
-                    <h2 class="card-title text-uppercase">Video Games and Aggression</h2>
-                    <p class="text-muted mb-2">
-                        <small><i class="far fa-calendar-alt me-1"></i>June 2025</small>
-                        <span class="ms-2 badge" style="background-color: var(--sanzo-orange);">EN</span>
-                        <span class="badge bg-secondary"><i class="fas fa-tag me-1"></i>Academic Essay</span>
-                    </p>
-                    <p class="card-text lead">
-                        This report looks that is really video games cause aggression or not. It compares different scientific views to see if games make people aggressive or if there are other reasons. It also includes studies showing how games can help reduce stress.
-                    </p>
-                    <a href="blog/game-aggression-report.html" class="btn btn-primary mt-3">Read Full Article &rarr;</a>
-                </div>
-            </div>
-
-            <div class="card mb-5">
-                <div class="card-body p-4">
-                    <h2 class="card-title text-uppercase">1980 Coup and Turkish Globalization</h2>
-                    <p class="text-muted mb-2">
-                        <small><i class="far fa-calendar-alt me-1"></i>June 2025</small>
-                        <span class="ms-2 badge" style="background-color: var(--sanzo-orange);">EN</span>
-                        <span class="badge bg-secondary"><i class="fas fa-tag me-1"></i>Academic Essay</span>
-                    </p>
-                    <p class="card-text lead">
-                        The 1980 military coup changed Turkey's politics and economy. This research explains how the new regime opened Turkey to the global market. It focuses on Turgut Özal's reforms, the switch to an export-based economy, and the rise of new businesses called the "Anatolian Tigers."
-                    </p>
-                    <a href="blog/1980-coup-globalization.html" class="btn btn-primary mt-3">Read Full Article &rarr;</a>
-                </div>
-            </div>
-
-            <div class="card mb-5">
-                <div class="card-body p-4">
-                    <h2 class="card-title text-uppercase">Dead Internet Theory</h2>
-                    <p class="text-muted mb-2">
-                        <small><i class="far fa-calendar-alt me-1"></i>February 2025</small>
-                        <span class="ms-2 badge" style="background-color: var(--sanzo-orange);">EN</span>
-                        <span class="badge bg-secondary"><i class="fas fa-tag me-1"></i>Academic Essay</span>
-                    </p>
-                    <p class="card-text lead">
-                        Is the internet really full of bots? This research looks at the "Dead Internet Theory," which says most online activity comes from AI, not real people. It explores how bots, algorithms, and fake content are changing the internet and making it harder to trust what we see online.
-                    </p>
-                    <a href="blog/dead-internet-theory.html" class="btn btn-primary mt-3">Read Full Article &rarr;</a>
-                </div>
-            </div>
-            
-            <div class="card mb-5">
-                <div class="card-body p-4">
-                    <h2 class="card-title text-uppercase">The Role of Game Industry in Japan's Public Diplomacy</h2>
-                    <p class="text-muted mb-2">
-                        <small><i class="far fa-calendar-alt me-1"></i>January 2025</small>
-                        <span class="ms-2 badge" style="background-color: var(--sanzo-orange);">EN</span>
-                        <span class="badge bg-secondary"><i class="fas fa-tag me-1"></i>Academic Essay</span>
-                    </p>
-                    <p class="card-text lead">
-                        This study looks at how Japan uses video games as "Soft Power" to improve its global image. It analyzes the "Cool Japan" strategy and how games like Pokémon and Mario help Japan connect with the world. It also covers the success of companies like Sony and Nintendo.
-                    </p>
-                    <a href="blog/game-industry-in-japan.html" class="btn btn-primary mt-3">Read Full Article &rarr;</a>
-                </div>
-            </div>
-
-            <div class="card mb-5">
-                <div class="card-body p-4">
-                    <h2 class="card-title text-uppercase">Spiderman ve Görev Yapısı</h2>
-                    <p class="text-muted mb-2">
-                        <small><i class="far fa-calendar-alt me-1"></i>June 2024</small>
-                        <span class="ms-2 badge" style="background-color: var(--sanzo-blue);">TR</span>
-                        <span class="badge bg-secondary"><i class="fas fa-tag me-1"></i>Game Content Analysis</span>
-                    </p>
-                    <p class="card-text lead">
-                        A detailed look at the design of Marvel's Spiderman by Insomniac Games. I analyze the game mechanics, like web-swinging and combat, to see how they keep players engaged. It explains why this game is so successful compared to older ones.
-                    </p>
-                    <a href="blog/spiderman-analizi.html" class="btn btn-primary mt-3">Read Full Article &rarr;</a>
-                </div>
-            </div>
-
-            <div class="card mb-5">
-                <div class="card-body p-4">
-                    <h2 class="card-title text-uppercase">Pokemon Analysis</h2>
-                    <p class="text-muted mb-2">
-                        <small><i class="far fa-calendar-alt me-1"></i>June 2023</small>
-                        <span class="ms-2 badge" style="background-color: var(--sanzo-orange);">EN</span>
-                        <span class="badge bg-secondary"><i class="fas fa-tag me-1"></i>Market Research</span>
-                    </p>
-                    <p class="card-text lead">
-                        A comprehensive analysis of Pokemon Sword & Shield and Pokemon Go. This case study covers the marketing strategies, target audience demographics, monetization models, and the sales performance of these titles, including the controversial #Dexit movement.
-                    </p>
-                    <a href="blog/pokemon-presentation.html" class="btn btn-primary mt-3">Read Full Article &rarr;</a>
-                </div>
-            </div>
-            
-            <div class="card mb-5">
-                <div class="card-body p-4">
-                    <h2 class="card-title text-uppercase">Persona 3 ve İçerik Analizi</h2>
-                    <p class="text-muted mb-2">
-                        <small><i class="far fa-calendar-alt me-1"></i>April 2023</small>
-                        <span class="ms-2 badge" style="background-color: var(--sanzo-blue);">TR</span>
-                        <span class="badge bg-secondary"><i class="fas fa-tag me-1"></i>Game Content Analysis</span>
-                    </p>
-                    <p class="card-text lead">
-                        Shin Megami Tensei evreninin kült yapımı Persona 3 üzerine detaylı bir inceleme. Oyunun J-RPG ve Sosyal Simülasyon türlerini nasıl harmanladığını, "Dark Hour" mekaniğini ve "Ölüm" teması etrafında şekillenen hikaye anlatımını analiz ediyorum.
-                    </p>
-                    <a href="blog/persona-3-analizi.html" class="btn btn-primary mt-3">Read Full Article &rarr;</a>
-                </div>
-            </div>
-
-            <div class="card mb-5">
-                <div class="card-body p-4">
-                    <h2 class="card-title text-uppercase">Arcadia Sinematografik Analiz</h2>
-                    <p class="text-muted mb-2">
-                        <small><i class="far fa-calendar-alt me-1"></i>January 2023</small>
-                        <span class="ms-2 badge" style="background-color: var(--sanzo-blue);">TR</span>
-                        <span class="badge bg-secondary"><i class="fas fa-tag me-1"></i>Comic Book Analysis</span>
-                    </p>
-                    <p class="card-text lead">
-                        Bu çalışmada Arcadia çizgi romanının görsel analizini yaptım ve hikaye anlatımında kullanılan kamera açılarını (Montaj, Alt Açı, Geniş Açı vb.) derledim.
-                    </p>
-                    <a href="blog/arcadia-analizi.html" class="btn btn-primary mt-3">Read Full Article &rarr;</a>
-                </div>
-            </div>
-
-            <div class="card mb-5">
-                <div class="card-body p-4">
-                    <h2 class="card-title text-uppercase">Yakuza Karakter Analizi: Akira Nishikiyama</h2>
-                    <p class="text-muted mb-2">
-                        <small><i class="far fa-calendar-alt me-1"></i>May 2022</small>
-                        <span class="ms-2 badge" style="background-color: var(--sanzo-blue);">TR</span>
-                        <span class="badge bg-secondary"><i class="fas fa-tag me-1"></i>Character Analysis</span>
-                    </p>
-                    <p class="card-text lead">
-                        Yakuza serisinin en trajik karakterlerinden Akira Nishikiyama'nın dönüşüm hikayesi. Kardeşlik, ihanet ve güçsüzlük temaları üzerinden, bir "Koi Balığı"nın "Ejderha" olmaya çalışırken nasıl yozlaştığını ve bu trajedinin ardındaki psikolojik süreçleri inceliyorum.
-                    </p>
-                    <a href="blog/yakuza-karkater-analizi.html" class="btn btn-primary mt-3">Read Full Article &rarr;</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer class="footer text-center">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-12 mb-5 mb-lg-0">
-                    <h4 class="text-uppercase mb-4">Connect with Me</h4>
-                    <a class="btn btn-outline-light btn-social mx-1" href="https://x.com/_pholsen" target="_blank"><i class="fab fa-twitter"></i></a>
-                    <a class="btn btn-outline-light btn-social mx-1" href="https://www.linkedin.com/in/kadircemyilmaz/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                    <a class="btn btn-outline-light btn-social mx-1" href="https://github.com/pholsen" target="_blank"><i class="fab fa-github"></i></a>
-                    <a class="btn btn-outline-light btn-social mx-1" href="https://pholsen.itch.io/" target="_blank"><i class="fab fa-itch-io"></i></a>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <div class="copyright py-4 text-center">
-        <div class="container"><small>Copyright &copy; Kadir Cem Yilmaz 2025</small></div>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/kadircemyilmaz/">LinkedIn</a>
+      <a href="https://github.com/pholsen">GitHub</a>
+      <a href="https://pholsen.itch.io/">itch.io</a>
+      <a href="https://x.com/_pholsen">X</a>
+      <a href="https://www.instagram.com/pholsendev/">Instagram</a>
+      <a href="https://www.tiktok.com/@pholsendev">TikTok</a>
     </div>
+    <a class="btn" href="assets/files/KadirCemYilmazCV.pdf">Download CV</a>
+  </div>
+</aside>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+<main class="main" id="main">
+<header class="head">
+  <div><h1>Articles</h1><p>Academic research, game design notes and game analysis</p></div>
+  <div class="filter" role="group" aria-label="Filter by language">
+    <button type="button" data-f="" aria-pressed="true">All</button>
+    <button type="button" data-f="en" aria-pressed="false">English</button>
+    <button type="button" data-f="tr" aria-pressed="false">Türkçe</button>
+  </div>
+</header>
+<div class="list">
+  <article class="card post first" data-lang="en">
+    <p class="meta">June 2026 · Academic Research · English</p>
+    <h2 lang="en"><a href="blog/analyzing-effect-of-local-game-news-sites.html">Analyzing the Effect of Local Game News Sites on Regional Sales in Turkey and Poland</a></h2>
+    <p>This Master's Thesis analyzes the commercial and cultural impact of gaming journalism on regional indie game sales in Turkey and Poland across 8 case studies (Stygian, The Thaumaturge, Supermarket Simulator, Darkwood, New Cycle, Carrion, Liar's Bar, The Invincible) using the Boxleiter Method and Steam review data.</p>
+    <div class="btns"><a class="btn" href="blog/analyzing-effect-of-local-game-news-sites.html">Read the thesis</a><a class="btn" href="https://zenodo.org/records/24298879/files/Yilmaz_MA_Thesis_Vizja_2026.pdf?download=1">PDF</a><a class="btn" href="https://doi.org/10.5281/zenodo.24298879">DOI</a></div>
+  </article>
+  <article class="card post" data-lang="en">
+    <p class="meta">June 2026 · Investigative Journalism · English</p>
+    <h2 lang="en"><a href="blog/game-over-for-rights.html">Game Over for Rights: Unfair Work Culture in Turkish Indie Games</a></h2>
+    <p>Working at a game studio usually sounds cool, but the reality is often quite different. This report analyzes business ethics violations and the impact of "crunch" culture on employee rights in Turkey’s independent game market, using the Hamlet Games case as a case study.</p>
+  </article>
+  <article class="card post" data-lang="en">
+    <p class="meta">June 2025 · Academic Essay · English</p>
+    <h2 lang="en"><a href="blog/game-aggression-report.html">Video Games and Aggression</a></h2>
+    <p>This report looks that is really video games cause aggression or not. It compares different scientific views to see if games make people aggressive or if there are other reasons. It also includes studies showing how games can help reduce stress.</p>
+  </article>
+  <article class="card post" data-lang="en">
+    <p class="meta">June 2025 · Academic Essay · English</p>
+    <h2 lang="en"><a href="blog/1980-coup-globalization.html">1980 Coup and Turkish Globalization</a></h2>
+    <p>The 1980 military coup changed Turkey's politics and economy. This research explains how the new regime opened Turkey to the global market. It focuses on Turgut Özal's reforms, the switch to an export-based economy, and the rise of new businesses called the "Anatolian Tigers."</p>
+  </article>
+  <article class="card post" data-lang="en">
+    <p class="meta">February 2025 · Academic Essay · English</p>
+    <h2 lang="en"><a href="blog/dead-internet-theory.html">Dead Internet Theory</a></h2>
+    <p>Is the internet really full of bots? This research looks at the "Dead Internet Theory," which says most online activity comes from AI, not real people. It explores how bots, algorithms, and fake content are changing the internet and making it harder to trust what we see online.</p>
+  </article>
+  <article class="card post" data-lang="en">
+    <p class="meta">January 2025 · Academic Essay · English</p>
+    <h2 lang="en"><a href="blog/game-industry-in-japan.html">The Role of Game Industry in Japan's Public Diplomacy</a></h2>
+    <p>This study looks at how Japan uses video games as "Soft Power" to improve its global image. It analyzes the "Cool Japan" strategy and how games like Pokémon and Mario help Japan connect with the world. It also covers the success of companies like Sony and Nintendo.</p>
+  </article>
+  <article class="card post" data-lang="tr">
+    <p class="meta">June 2024 · Game Content Analysis · Türkçe</p>
+    <h2 lang="tr"><a href="blog/spiderman-analizi.html">Spiderman ve Görev Yapısı</a></h2>
+    <p>A detailed look at the design of Marvel's Spiderman by Insomniac Games. I analyze the game mechanics, like web-swinging and combat, to see how they keep players engaged. It explains why this game is so successful compared to older ones.</p>
+  </article>
+  <article class="card post" data-lang="en">
+    <p class="meta">June 2023 · Market Research · English</p>
+    <h2 lang="en"><a href="blog/pokemon-presentation.html">Pokemon Analysis</a></h2>
+    <p>A comprehensive analysis of Pokemon Sword & Shield and Pokemon Go. This case study covers the marketing strategies, target audience demographics, monetization models, and the sales performance of these titles, including the controversial #Dexit movement.</p>
+  </article>
+  <article class="card post" data-lang="tr">
+    <p class="meta">April 2023 · Game Content Analysis · Türkçe</p>
+    <h2 lang="tr"><a href="blog/persona-3-analizi.html">Persona 3 ve İçerik Analizi</a></h2>
+    <p lang="tr">Shin Megami Tensei evreninin kült yapımı Persona 3 üzerine detaylı bir inceleme. Oyunun J-RPG ve Sosyal Simülasyon türlerini nasıl harmanladığını, "Dark Hour" mekaniğini ve "Ölüm" teması etrafında şekillenen hikaye anlatımını analiz ediyorum.</p>
+  </article>
+  <article class="card post" data-lang="tr">
+    <p class="meta">January 2023 · Comic Book Analysis · Türkçe</p>
+    <h2 lang="tr"><a href="blog/arcadia-analizi.html">Arcadia Sinematografik Analiz</a></h2>
+    <p lang="tr">Bu çalışmada Arcadia çizgi romanının görsel analizini yaptım ve hikaye anlatımında kullanılan kamera açılarını (Montaj, Alt Açı, Geniş Açı vb.) derledim.</p>
+  </article>
+  <article class="card post" data-lang="tr">
+    <p class="meta">May 2022 · Character Analysis · Türkçe</p>
+    <h2 lang="tr"><a href="blog/yakuza-karkater-analizi.html">Yakuza Karakter Analizi: Akira Nishikiyama</a></h2>
+    <p lang="tr">Yakuza serisinin en trajik karakterlerinden Akira Nishikiyama'nın dönüşüm hikayesi. Kardeşlik, ihanet ve güçsüzlük temaları üzerinden, bir "Koi Balığı"nın "Ejderha" olmaya çalışırken nasıl yozlaştığını ve bu trajedinin ardındaki psikolojik süreçleri inceliyorum.</p>
+  </article>
+</div>
+</main>
+
+</div>
+<script>
+document.querySelectorAll('.filter button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.filter button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    document.querySelectorAll('.post').forEach(function (p) { p.hidden = !!b.dataset.f && p.dataset.lang !== b.dataset.f; });
+  });
+});
+</script>
 </body>
 </html>

@@ -1,0 +1,65 @@
+/* Yazi sayfalari: eski metinlerin kullandigi siniflar, yeni gorunumle */
+.article{width:100%;max-width:1040px;padding:clamp(22px,4vw,56px)}
+.article header{padding-bottom:26px;margin-bottom:34px;border-bottom:2px solid var(--navy)}
+.article h1{font-size:clamp(32px,3.4vw,50px)}
+.article header p{margin-top:12px;font-size:18px}
+.article header .meta{margin:0 0 12px;font-size:16px}
+.article header .btns{margin-top:20px}
+.text-body{font-size:18px;line-height:1.75;overflow-wrap:break-word}
+.text-body p{margin:0 0 1.3em}
+.text-body h2,.text-body h3,.text-body h4,.text-body h5{font-weight:800;letter-spacing:-.01em;line-height:1.2;margin:1.7em 0 .7em;color:var(--navy)!important}
+.text-body h2{font-size:32px}.text-body h3{font-size:26px}.text-body h4{font-size:20px}.text-body h5{font-size:18px}
+.text-body>:first-child,.text-body div>h3:first-child,.text-body div>h4:first-child,.text-body div>h5:first-child{margin-top:0}
+.text-body a{font-weight:500;text-underline-offset:3px}
+.text-body ul,.text-body ol{margin:0 0 1.4em;padding-left:1.3em}
+.text-body li{margin-bottom:.45em}
+.text-body hr{border:0;border-top:2px solid var(--navy);opacity:.2;margin:44px 0}
+.text-body sup{font-size:.75em;line-height:0}
+.text-body img{display:block;max-width:100%;height:auto;max-height:520px;margin:0 auto;border:2px solid var(--navy);border-radius:12px;box-shadow:5px 5px 0 var(--orange)}
+.text-body img+img{margin-top:24px}
+.text-body figure{margin:36px 0}
+.text-body figcaption,.text-body .img-caption{margin-top:16px;font-size:16px;text-align:center}
+.text-body .img-caption{margin-bottom:32px}
+.text-body .slide-image+.img-caption{margin-top:16px}
+.fw-bold,.font-weight-bold{font-weight:700}
+.fst-italic{font-style:italic}
+.text-center{text-align:center}
+.list-unstyled{list-style:none;padding-left:0!important}
+
+/* yan yana resim + metin */
+.row{display:flex;flex-wrap:wrap;gap:28px 36px;margin-bottom:40px}
+.row>*{flex:1 1 100%;min-width:0}
+.row>[class*=col-lg-6],.row>[class*=col-md-5],.row>[class*=col-md-6]{flex:1 1 300px}
+.row>.col-6{flex:1 1 200px}
+.row>.col-lg-4{flex:1 1 240px}
+.content-block{align-items:center;margin-bottom:56px}
+.content-block.flex-row-reverse{flex-direction:row-reverse}
+
+/* tablolar */
+.table-responsive,.table-custom{overflow-x:auto;margin:28px 0}
+.text-body table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.45;background:#fff}
+.text-body caption{caption-side:top;text-align:left;font-weight:700;padding:0 0 10px}
+.text-body th,.text-body td{padding:10px 12px;border:1px solid #c0a9b3;text-align:left;vertical-align:top}
+.text-body thead th{background:var(--navy);color:var(--cream)}
+
+/* kutular */
+.alert,.toc-box,.presentation-box,.text-body .note{background:#f4eff2!important;border:0!important;border-radius:12px;padding:20px 24px;margin:28px 0}
+.alert>:last-child,.toc-box>:last-child,.presentation-box>:last-child{margin-bottom:0}
+.toc-box .row{margin:0}
+.text-body .bg-light{background:none;padding:0;margin:20px 0;font-size:16px;font-weight:500}
+.case-study-box{margin:48px 0;border-top:4px solid var(--orange);padding-top:24px}
+.case-study-header h3{margin:0 0 20px}
+.bib-item{font-size:16px;line-height:1.5;padding-left:1.5em;text-indent:-1.5em;margin-bottom:14px}
+.text-break{word-break:break-word}
+.technique-header{margin-bottom:24px}
+.screenshot-container{margin:32px 0}
+.screenshot-title{font-weight:700;font-size:20px;margin-bottom:12px}
+.back{margin-top:44px}
+
+/* game-over-for-rights: ekran goruntusu canlandirmalari */
+.msg-container{background:#0b141a;border:1px solid #202c33;border-radius:8px;padding:16px;margin-bottom:16px;max-width:600px}
+.msg-bubble{position:relative;background:#202c33;border-radius:8px;padding:8px 12px;margin-bottom:8px;color:#e9edef;font-size:15px}
+.msg-time{display:block;font-size:12px;color:#8696a0;text-align:right;margin-top:4px}
+.msg-reaction{position:absolute;bottom:-10px;right:20px;background:#182229;border:1px solid #2a3942;border-radius:12px;padding:2px 6px;font-size:12px}
+.msg-author{display:block;color:#53bdeb;font-size:14px;font-weight:500;margin-bottom:4px}
+@media(max-width:560px){.text-body{font-size:17px}}
