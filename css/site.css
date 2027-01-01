@@ -4,7 +4,7 @@
   /* eski yazilardaki degisken adlari */
   --sanzo-blue:var(--navy);--sanzo-orange:var(--orange);--sanzo-cream:var(--cream)}
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:28px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:100px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--cream);color:var(--navy);font:400 17px/1.5 Rubik,system-ui,sans-serif}
 a{color:var(--navy)}
 h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.015em;line-height:1.1}
@@ -30,9 +30,10 @@ ul{margin:0;padding-left:20px}
 .who{padding:18px 24px 24px;display:flex;flex-direction:column;gap:12px}
 .logo{font:600 32px/40px 'Pixelify Sans',Rubik,monospace;text-decoration:none;align-self:flex-start}
 .name{font-size:34px;font-weight:800;line-height:1.08;letter-spacing:-.015em}
-.menu{display:flex;flex-direction:column;gap:8px;margin:4px 0}
-.menu a{font-size:20px;font-weight:700;line-height:26px;padding:10px 18px;border:2px solid var(--orange);border-radius:11px;text-decoration:none;transition:background-color .2s,color .2s,border-color .2s}
-.menu a:hover,.menu a[aria-current]{background:#fff;border-color:#fff;color:var(--navy)}
+/* ust menu: sayfayla birlikte ustte kalir */
+.menu{position:sticky;top:0;z-index:5;display:flex;gap:10px;background:#fff;margin:-28px -12px -10px -4px;padding:28px 12px 12px 4px}
+.menu a{flex:1;text-align:center;font-size:19px;font-weight:700;line-height:26px;padding:9px 12px;border:2px solid var(--navy);border-radius:11px;background:#fff;text-decoration:none;white-space:nowrap;transition:background-color .2s,color .2s}
+.menu a:hover,.menu a[aria-current]{background:var(--navy);color:#fff}
 .social{display:flex;flex-direction:column;gap:8px}
 .social a{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:500;line-height:24px;padding:8px 18px;border:2px solid var(--orange);border-radius:11px;text-decoration:none;transition:background-color .2s,color .2s,border-color .2s}
 .social a:hover{background:#fff;border-color:#fff;color:var(--navy)}
@@ -49,10 +50,10 @@ ul{margin:0;padding-left:20px}
 .side-menu .btn{color:var(--navy);text-align:center}
 .side-menu .btn:hover{background:var(--cream)}
 /* menu ekrandan uzunsa sayfayla kayar, alt ucu gorununce sabitlenir; --boy: menunun yaklasik boyu */
-@media(min-width:900px){.side-menu{--boy:1136px;top:min(28px,calc(100vh - var(--boy) - 28px))}}
+@media(min-width:900px){.side-menu{--boy:966px;top:min(28px,calc(100vh - var(--boy) - 28px))}}
 
 /* kisa ekranda CV butonu ilk bakista gorunsun */
-@media(min-width:900px) and (max-height:760px){.side-menu{--boy:1045px}.portrait{height:150px;object-position:50% 37%}.name{font-size:32px}.menu a{padding:6px 18px}}
+@media(min-width:900px) and (max-height:760px){.side-menu{--boy:886px}.portrait{height:150px;object-position:50% 37%}.name{font-size:32px}}
 
 /* ana sayfadaki canli kartlar */
 .rows{container-type:inline-size;display:flex;flex-direction:column;gap:26px}
@@ -191,8 +192,9 @@ ul{margin:0;padding-left:20px}
   .logo,.name{margin-left:106px}
   .logo{line-height:36px}
   .name{font-size:29px;min-height:64px}
-  .menu{flex-direction:row}
-  .menu a{flex:1;text-align:center;font-size:17px;padding:8px 6px}
+  html{scroll-padding-top:70px}
+  .menu{gap:4px;margin:-10px -12px -12px 0;padding:10px 12px 10px 0;overflow-x:auto;scrollbar-width:none}
+  .menu a{flex:1 0 auto;font-size:clamp(12px,3.3vw,17px);line-height:22px;padding:7px 4px;border-radius:9px}
   .social{display:grid;grid-template-columns:repeat(4,1fr)}
   .social a{justify-content:center;gap:0;font-size:0;padding:9px 0}
   .social a::before{width:22px;height:22px}
@@ -206,3 +208,28 @@ ul{margin:0;padding-left:20px}
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
 @media print{.side-menu,.filter,.skip{display:none}.card{box-shadow:none}}
+
+/* sosyal medya videolari: kendiliginden akan serit (js/videos.js); elle de kayar */
+.reel{position:relative}
+.go{position:absolute;top:42%;z-index:2;width:54px;height:54px;padding:0;font:700 24px/1 Rubik,sans-serif;color:var(--navy);background:#fff;border:2px solid var(--navy);border-radius:11px;box-shadow:4px 4px 0 var(--orange);cursor:pointer;transform:translateY(-50%);opacity:0;transition:opacity .2s,background-color .2s,color .2s}
+/* oklar yalniz serite gelince (ya da klavyeyle) gorunur */
+.reel:hover .go,.go:focus-visible{opacity:1}
+.go:hover{background:var(--navy);color:#fff}
+.go[data-go="-1"]{left:12px}
+.go[data-go="1"]{right:12px}
+/* kenar bosluklari golgeler kesilmesin diye */
+@media(hover:none),(max-width:600px){.go{display:none}}
+.vids{display:flex;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;margin:-6px -12px -14px -4px;padding:6px 0 14px 4px}
+.vids::-webkit-scrollbar{display:none}
+.vids.drag,.vids.drag .vid{cursor:grabbing}
+.vids,.vid{user-select:none;-webkit-user-select:none}
+.reel+.sec{margin-top:14px}
+.vid{flex:0 0 clamp(200px,19cqw,290px);margin-right:26px;display:block;padding:0;font:inherit;text-align:left;cursor:grab;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.vid:is(:hover,:focus-visible){transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--orange)}
+.vid video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:var(--navy)}
+.vid .cap{display:block;position:static;height:auto;padding:10px 14px 12px;border-top:2px solid var(--navy);background:#fff}
+.player{padding:14px;max-width:none;max-height:none;margin:auto}
+.player::backdrop{background:#4f4086e0}
+.player video{display:block;width:min(calc(100vw - 60px),calc((100dvh - 130px)*9/16),506px);aspect-ratio:9/16;border-radius:8px;background:var(--navy)}
+.player .btns{margin-top:14px;flex-wrap:nowrap}
+.player .btn{flex:1;font-family:inherit;font-size:17px;cursor:pointer;padding:10px 8px}

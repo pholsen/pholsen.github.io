@@ -30,11 +30,6 @@
     <a class="logo" href="index.html">pholsen</a>
     <h1 class="name">Kadir Cem Yılmaz</h1>
     <p class="lead">Game designer and co-founder of WishMore Games. Based in Mersin, Türkiye.</p>
-    <nav class="menu" aria-label="Main">
-      <a href="index.html#games">Games</a>
-      <a href="blog.html">Articles</a>
-      <a href="index.html#about">About</a>
-    </nav>
     <a class="btn" href="assets/files/KadirCemYilmazCV.pdf" target="_blank" rel="noopener">Download CV</a>
     <div class="social">
       <a href="mailto:kadircemyilmaz@outlook.com">Email</a>
@@ -50,9 +45,16 @@
 </aside>
 
 <main class="main" id="main">
+<nav class="menu" aria-label="Main">
+  <a href="#games">Games</a>
+  <a href="#videos">Social media</a>
+  <a href="#writing">Research</a>
+  <a href="blog.html">Blog</a>
+  <a href="#about">About</a>
+</nav>
 <div class="rows" id="games">
 <header class="sec">
-  <h2>Portfolio</h2>
+  <h2>Games</h2>
 </header>
 <div class="row duo">
   <article class="card live game">
@@ -125,7 +127,89 @@
     </div></div>
   </article>
 </div>
-<header class="sec">
+<header class="sec" id="videos">
+  <h2>Social media</h2>
+  <p>Filming, editing and Meta ads.</p>
+</header>
+<div class="reel">
+<button class="go" type="button" data-go="-1" aria-label="Previous videos">←</button>
+<button class="go" type="button" data-go="1" aria-label="More videos">→</button>
+<div class="vids">
+  <button class="card vid" type="button" data-video="assets/video/myth.mp4" aria-label="Play video: Myth or fact">
+    <video src="assets/video/myth-loop.mp4" poster="assets/video/myth.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">Myth or fact</span><span class="k">Presenter ad</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/interviews.mp4" aria-label="Play video: Interviews">
+    <video src="assets/video/interviews-loop.mp4" poster="assets/video/interviews.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">Interviews</span><span class="k">At a market</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/chat.mp4" aria-label="Play video: Chat story">
+    <video src="assets/video/chat-loop.mp4" poster="assets/video/chat.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">Chat story</span><span class="k">Text message ad</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/cafe.mp4" aria-label="Play video: Café tour">
+    <video src="assets/video/cafe-loop.mp4" poster="assets/video/cafe.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">Café tour</span><span class="k">Venue promo</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/offer.mp4" aria-label="Play video: Tag a friend">
+    <video src="assets/video/offer-loop.mp4" poster="assets/video/offer.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">Tag a friend</span><span class="k">Campaign ad</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/sound.mp4" aria-label="Play video: Sound on">
+    <video src="assets/video/sound-loop.mp4" poster="assets/video/sound.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">Sound on</span><span class="k">ASMR ad</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/market.mp4" aria-label="Play video: New Year market">
+    <video src="assets/video/market-loop.mp4" poster="assets/video/market.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">New Year market</span><span class="k">Event promo</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/welcome.mp4" aria-label="Play video: Welcome tour">
+    <video src="assets/video/welcome-loop.mp4" poster="assets/video/welcome.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">Welcome tour</span><span class="k">Point of view ad</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/display.mp4" aria-label="Play video: Window display">
+    <video src="assets/video/display-loop.mp4" poster="assets/video/display.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">Window display</span><span class="k">Product video</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/versus.mp4" aria-label="Play video: Which one?">
+    <video src="assets/video/versus-loop.mp4" poster="assets/video/versus.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">Which one?</span><span class="k">Comparison ad</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/skin.mp4" aria-label="Play video: Skin care">
+    <video src="assets/video/skin-loop.mp4" poster="assets/video/skin.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">Skin care</span><span class="k">Presenter ad</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/sale.mp4" aria-label="Play video: New Year sale">
+    <video src="assets/video/sale-loop.mp4" poster="assets/video/sale.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">New Year sale</span><span class="k">Campaign ad</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/shaving.mp4" aria-label="Play video: Still shaving?">
+    <video src="assets/video/shaving-loop.mp4" poster="assets/video/shaving.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">Still shaving?</span><span class="k">Problem and solution</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/wishes.mp4" aria-label="Play video: New Year wishes">
+    <video src="assets/video/wishes-loop.mp4" poster="assets/video/wishes.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">New Year wishes</span><span class="k">Interviews</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/expert.mp4" aria-label="Play video: Ask the expert">
+    <video src="assets/video/expert-loop.mp4" poster="assets/video/expert.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">Ask the expert</span><span class="k">Q&amp;A ad</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/device.mp4" aria-label="Play video: How it works">
+    <video src="assets/video/device-loop.mp4" poster="assets/video/device.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">How it works</span><span class="k">Device ad</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/stands.mp4" aria-label="Play video: Jewellery stands">
+    <video src="assets/video/stands-loop.mp4" poster="assets/video/stands.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">Jewellery stands</span><span class="k">Product video</span></span>
+  </button>
+  <button class="card vid" type="button" data-video="assets/video/limited.mp4" aria-label="Play video: Limited offer">
+    <video src="assets/video/limited-loop.mp4" poster="assets/video/limited.jpg" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <span class="cap"><span class="t">Limited offer</span><span class="k">Campaign ad</span></span>
+  </button>
+</div>
+</div>
+<header class="sec" id="writing">
   <h2>Research and writing</h2>
 </header>
 <div class="row low">
@@ -170,6 +254,12 @@
 </main>
 
 </div>
+<dialog class="card player" aria-label="Video">
+  <video controls playsinline></video>
+  <div class="btns"><button class="btn" type="button" autofocus data-next>Next video</button><button class="btn" type="button" data-close>Close</button></div>
+</dialog>
 <script src="js/slides.js" defer></script>
+<script src="js/videos.js" defer></script>
+<script src="js/menu.js" defer></script>
 </body>
 </html>
